@@ -6,6 +6,49 @@ Designed for authors and publishers across Ethiopia and international markets to
 
 ---
 
+## 🛠 Tech Stack
+
+### Frontend
+- ![Next.js](https://img.shields.io/badge/Next.js-14.2.20-black?style=flat-square&logo=next.js) **Next.js 14** - React meta-framework with App Router and SSR
+- ![React](https://img.shields.io/badge/React-18.3.1-61dafb?style=flat-square&logo=react) **React 18** - UI library for interactive components
+- ![TypeScript](https://img.shields.io/badge/TypeScript-5.7.2-3178c6?style=flat-square&logo=typescript) **TypeScript** - Type-safe JavaScript with strict mode
+- ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4.16-06b6d4?style=flat-square&logo=tailwindcss) **Tailwind CSS** - Utility-first CSS framework
+- ![Lucide React](https://img.shields.io/badge/Lucide_React-0.468.0-f97316?style=flat-square&logo=lucide) **Lucide React** - Beautiful SVG icon library
+
+### Backend & Services
+- ![Node.js](https://img.shields.io/badge/Node.js-18%2B-339933?style=flat-square&logo=node.js) **Node.js** - JavaScript runtime
+- ![TypeScript](https://img.shields.io/badge/TypeScript-5.7.2-3178c6?style=flat-square&logo=typescript) **TypeScript** - Type-safe backend code
+
+### Database & ORM
+- ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-336791?style=flat-square&logo=postgresql) **PostgreSQL 16** - Relational database
+- ![Prisma](https://img.shields.io/badge/Prisma-5.22.0-2d3748?style=flat-square&logo=prisma) **Prisma ORM** - Database ORM and query builder
+
+### Storage & Caching
+- ![MinIO](https://img.shields.io/badge/MinIO-S3_Compatible-red?style=flat-square&logo=minio) **MinIO** - S3-compatible object storage
+- ![Redis](https://img.shields.io/badge/Redis-7-dc382d?style=flat-square&logo=redis) **Redis** - In-memory cache and session store
+- ![AWS SDK](https://img.shields.io/badge/AWS_SDK-S3_Client-ff9900?style=flat-square&logo=amazon-aws) **AWS SDK S3** - S3 client for file operations
+
+### Security & Utilities
+- ![bcryptjs](https://img.shields.io/badge/bcryptjs-3.0.3-444?style=flat-square) **bcryptjs** - Password hashing
+- ![Decimal.js](https://img.shields.io/badge/Decimal.js-10.4.3-00a98f?style=flat-square) **Decimal.js** - Precise decimal arithmetic for financial calculations
+- ![Zod](https://img.shields.io/badge/Zod-3.23.8-3068ad?style=flat-square) **Zod** - TypeScript-first schema validation
+
+### Testing & Quality
+- ![Vitest](https://img.shields.io/badge/Vitest-2.1.8-6e9f18?style=flat-square&logo=vitest) **Vitest** - Unit and integration testing framework
+- ![Testing Library](https://img.shields.io/badge/Testing_Library-16.1.0-e34c26?style=flat-square) **Testing Library** - React component testing utilities
+- ![ESLint](https://img.shields.io/badge/ESLint-8.57.1-4b32c3?style=flat-square&logo=eslint) **ESLint** - Code quality and linting
+
+### DevOps & Infrastructure
+- ![Docker](https://img.shields.io/badge/Docker-Compose-2496ed?style=flat-square&logo=docker) **Docker & Docker Compose** - Containerization and orchestration
+- ![TypeScript](https://img.shields.io/badge/TypeScript-5.7.2-3178c6?style=flat-square&logo=typescript) **ts-node** - TypeScript execution environment
+- ![Autoprefixer](https://img.shields.io/badge/Autoprefixer-10.4.20-dd3735?style=flat-square) **Autoprefixer** - CSS vendor prefixing
+- ![PostCSS](https://img.shields.io/badge/PostCSS-8.4.49-dd3012?style=flat-square) **PostCSS** - CSS transformation
+
+### Build & Deployment
+- ![npm](https://img.shields.io/badge/npm-Package_Manager-cb3837?style=flat-square&logo=npm) **npm** - JavaScript package manager
+
+---
+
 ## 🏗 System Architecture & Design Principles
 
 ### 1. Modular Architecture & Clean Layered Separation
